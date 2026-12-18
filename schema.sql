@@ -9,6 +9,32 @@ CREATE TABLE IF NOT EXISTS players (
     age INTEGER
 );
 
+CREATE TABLE IF NOT EXISTS team (
+    teamID INTEGER PRIMARY KEY,
+    teamName TEXT
+);
+
+CREATE TABLE IF NOT EXISTS games (
+    gameID INTEGER PRIMARY KEY,
+    week INTEGER,
+    season INTEGER,
+    homeTeam TEXT,
+    awayTeam TEXT,
+    homeScore INTEGER,
+    awayScore INTEGER
+);
+
+-- we might not need this table
+CREATE TABLE IF NOT EXISTS weeks (
+    week INTEGER PRIMARY KEY,
+    weekNumber INTEGER
+);  
+
+CREATE TABLE IF NOT EXISTS seasons (
+    seasonYear INTEGER PRIMARY KEY
+);
+
+
 CREATE TABLE IF NOT EXISTS passing (
     playerID INTEGER PRIMARY KEY REFERENCES players(playerID),
     completions INTEGER,

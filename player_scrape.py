@@ -1,4 +1,5 @@
 import requests, json, os
+#THIS FILE IS DEPRECATED.
 
 url = "https://www.espn.com/nfl/player/_/id/4426515/puka-nacua"
 html = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=10).text
